@@ -13,4 +13,4 @@ To add the plugin to your Hippo project, navigate to the CMS project and add the
 </dependency>
 ```
 
-Replace the hippo-ng.version with the correct number or add it to the main pom.xml as a property (this would be considered to be a best practice).
+Replace the hippo-ng.version with the correct number or add the right version to the main pom.xml as a property (this could be considered to be a best practice anyways).
