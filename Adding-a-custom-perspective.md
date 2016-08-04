@@ -2,7 +2,7 @@ Perspectives are those icons on the left hand side that group the main features 
 
 ## Prerequisites
 
-This assumes you already have a project up and running and installed the plugin according to the [Installation Instructions](https://github.com/ibronsveld/hippo-ng/wiki/install)
+This assumes you already have a project up and running and installed the plugin according to the [Installation Instructions](https://github.com/ibronsveld/hippo-ng/wiki/installing-the-plugin)
 
 ## Add the perspective logic to the CMS
 
