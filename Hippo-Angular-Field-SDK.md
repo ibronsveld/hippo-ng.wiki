@@ -5,7 +5,7 @@ The Hippo CMS Angular Plugin SDK is provided to your Angular application automat
 First, the application module should have been setup to have a dependency on the SDK module, like this:
 
 ```javascript
-var app = angular.module('newsRoomApp', ['ngMaterial', 'hippoAngularSDK']);
+var app = angular.module('app', ['ngMaterial', 'hippoAngularSDK']);
 ```
 
 Whenever the Hippo CMS plugin renders the HTML, it will wrap the configured directive with another directive. This directive provides a controller that can be required by the plugin directive, like this:
